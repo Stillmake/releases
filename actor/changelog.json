@@ -1,5 +1,22 @@
 [
   {
+    "version": "2.9.1",
+    "build": 521,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "The bundled actor CLI replaces actorterm:// links",
+          "Open terminal sessions, read output, and send input with the actor CLI",
+          "Add command bar buttons and set tab group workspaces with the actor CLI",
+          "Filter working tree changes by file type",
+          "Close all files or all Git tabs from the sidebar",
+          "Find terminal themes and voice input in Settings"
+        ]
+      }
+    ]
+  },
+  {
     "version": "2.9.0",
     "build": 513,
     "notes": [

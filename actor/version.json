@@ -1,5 +1,23 @@
 [
   {
+    "version": "2.9.1",
+    "build": 521,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "The bundled actor CLI replaces actorterm:// links",
+          "Open terminal sessions, read output, and send input with the actor CLI",
+          "Add command bar buttons and set tab group workspaces with the actor CLI",
+          "Filter working tree changes by file type",
+          "Close all files or all Git tabs from the sidebar",
+          "Find terminal themes and voice input in Settings"
+        ]
+      }
+    ],
+    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.9.1-521/Actor.dmg"
+  },
+  {
     "version": "2.9.0",
     "build": 513,
     "notes": [
@@ -119,28 +137,5 @@
       }
     ],
     "url": "https://github.com/Stillmake/releases/releases/download/actor-2.8.3-477/Actor.dmg"
-  },
-  {
-    "version": "2.8.2",
-    "build": 466,
-    "notes": [
-      {
-        "title": "New Features",
-        "items": [
-          "Stage and unstage individual hunks in the Git changes list",
-          "View diffs side by side and toggle full-file context",
-          "Drag tabs between groups and reorder groups in the sidebar",
-          "Run stash actions from the Git history context menu"
-        ]
-      },
-      {
-        "title": "Bug Fixes",
-        "items": [
-          "Keep the titlebar background correct in compact mode",
-          "Show newly created stashes immediately and label stashes by their short OID"
-        ]
-      }
-    ],
-    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.8.2-466/Actor.dmg"
   }
 ]
