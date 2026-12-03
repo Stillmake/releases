@@ -1,5 +1,24 @@
 [
   {
+    "version": "1.1.4",
+    "build": 50,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Mirror notifications to Telegram"
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "Notifications no longer get stuck behind an undeliverable Telegram message"
+        ]
+      }
+    ],
+    "url": "https://github.com/Stillmake/releases/releases/download/moof-1.1.4-50/Moof.dmg"
+  },
+  {
     "version": "1.1.3",
     "build": 47,
     "notes": [
@@ -93,22 +112,5 @@
       }
     ],
     "url": "https://github.com/Stillmake/releases/releases/download/moof-1.0.1-34/Moof.dmg"
-  },
-  {
-    "version": "1.0",
-    "build": 29,
-    "notes": [
-      {
-        "title": "New Features",
-        "items": [
-          "Floating notification cards triggered from the moof:// URL scheme or the moof command line tool",
-          "Default, Elden Ring, Mario and Hollow Knight themes, chosen in the menu or per notification",
-          "Cards persist until dismissed and report results back to the CLI",
-          "Install the CLI from the menu bar, or copy a prompt that teaches an AI agent to use it",
-          "Open at login"
-        ]
-      }
-    ],
-    "url": "https://github.com/Stillmake/releases/releases/download/moof-1.0-29/Moof.dmg"
   }
 ]
