@@ -1,5 +1,29 @@
 [
   {
+    "version": "2.9.2",
+    "build": 533,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Reorder panes by dragging them",
+          "Drag files onto editors to open them to the side",
+          "Filter Git history by the current and remote branches",
+          "See outgoing commit counts and push in triangular workflows",
+          "Set a tab group workspace from a session",
+          "See session attention and progress in the status indicator",
+          "See empty and missing folders in the file tree"
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "Failed Git actions show an error in context"
+        ]
+      }
+    ]
+  },
+  {
     "version": "2.9.1",
     "build": 521,
     "notes": [
