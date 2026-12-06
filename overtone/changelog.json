@@ -1,0 +1,18 @@
+[
+  {
+    "version": "1.0.0",
+    "build": 1,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Dictate into apps with a keyboard shortcut",
+          "Review and reuse past dictations",
+          "Refine dictation with AI providers and custom presets",
+          "Skip AI filtering for an individual dictation",
+          "Add hotwords for speech recognition"
+        ]
+      }
+    ]
+  }
+]
