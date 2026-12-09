@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.9.4",
+    "build": 560,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Remember sidebar and panel visibility across launches",
+          "Show Git errors in the attention filter"
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "Split panes are preserved when restoring a layout"
+        ]
+      }
+    ],
+    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.9.4-560/Actor.dmg"
+  },
+  {
     "version": "2.9.3",
     "build": 547,
     "notes": [
@@ -114,28 +134,5 @@
       }
     ],
     "url": "https://github.com/Stillmake/releases/releases/download/actor-2.8.6-504/Actor.dmg"
-  },
-  {
-    "version": "2.8.5",
-    "build": 488,
-    "notes": [
-      {
-        "title": "New Features",
-        "items": [
-          "Show Antigravity task titles in terminal tabs",
-          "Show the active AI agent sooner after launching it from a shell",
-          "Squash a commit into its parent from Git history",
-          "Fetch directly from the Git toolbar",
-          "Git history and branch controls use a tighter layout"
-        ]
-      },
-      {
-        "title": "Bug Fixes",
-        "items": [
-          "Editing a commit message no longer stalls on long histories"
-        ]
-      }
-    ],
-    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.8.5-488/Actor.dmg"
   }
 ]
