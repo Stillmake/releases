@@ -1,5 +1,20 @@
 [
   {
+    "version": "2.10.0",
+    "build": 567,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Run actions in floating terminals",
+          "Detach panes from split tabs",
+          "Reveal hidden branches after Git actions",
+          "Filter LLM sessions with a shortcut"
+        ]
+      }
+    ]
+  },
+  {
     "version": "2.9.4",
     "build": 560,
     "notes": [
