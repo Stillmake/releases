@@ -1,5 +1,28 @@
 [
   {
+    "version": "1.0.2",
+    "build": 44,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Manage hotwords as compact removable chips",
+          "Choose any LLM filter for a past transcription from its sparkle menu",
+          "Copy raw transcripts alongside final text",
+          "Use Overtone in Simplified Chinese"
+        ]
+      },
+      {
+        "title": "Improvements",
+        "items": [
+          "History opens faster by rendering only visible entries",
+          "Use consistent capsule actions and HUD colors"
+        ]
+      }
+    ],
+    "url": "https://github.com/Stillmake/releases/releases/download/overtone-1.0.2-44/Overtone.dmg"
+  },
+  {
     "version": "1.0.1",
     "build": 1,
     "notes": [
