@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.1",
+    "build": 1,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Copy the last transcription from the main window",
+          "Send feedback through GitHub"
+        ]
+      }
+    ],
+    "url": "https://github.com/Stillmake/releases/releases/download/overtone-1.0.1-1/Overtone.dmg"
+  },
+  {
     "version": "1.0.0",
     "build": 1,
     "notes": [

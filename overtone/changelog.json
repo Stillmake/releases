@@ -1,5 +1,18 @@
 [
   {
+    "version": "1.0.1",
+    "build": 1,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Copy the last transcription from the main window",
+          "Send feedback through GitHub"
+        ]
+      }
+    ]
+  },
+  {
     "version": "1.0.0",
     "build": 1,
     "notes": [
