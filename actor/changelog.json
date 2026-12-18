@@ -1,5 +1,29 @@
 [
   {
+    "version": "2.11.0",
+    "build": 585,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Pin session alerts as floating banners",
+          "Open files in Actor with actor open and local file links",
+          "Open the active workspace in Finder from the command palette",
+          "Sort tags ascending or descending in the Git panel",
+          "Disabling tab groups hides them without merging",
+          "Show Paths works with tab groups enabled"
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "Newly created tags are revealed in the Git panel",
+          "Split tab panes show path lines in the sidebar"
+        ]
+      }
+    ]
+  },
+  {
     "version": "2.10.0",
     "build": 567,
     "notes": [
