@@ -1,5 +1,25 @@
 [
   {
+    "version": "2.11.1",
+    "build": 590,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Clear idle sessions, unmodified files and Git tabs from the sidebar or command palette",
+          "Automatically show the current branch and its remote in Git history"
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "Git diffs no longer appear empty when a binary file changes"
+        ]
+      }
+    ],
+    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.11.1-590/Actor.dmg"
+  },
+  {
     "version": "2.11.0",
     "build": 585,
     "notes": [
@@ -104,23 +124,5 @@
       }
     ],
     "url": "https://github.com/Stillmake/releases/releases/download/actor-2.9.2-533/Actor.dmg"
-  },
-  {
-    "version": "2.9.1",
-    "build": 521,
-    "notes": [
-      {
-        "title": "New Features",
-        "items": [
-          "The bundled actor CLI replaces actorterm:// links",
-          "Open terminal sessions, read output, and send input with the actor CLI",
-          "Add command bar buttons and set tab group workspaces with the actor CLI",
-          "Filter working tree changes by file type",
-          "Close all files or all Git tabs from the sidebar",
-          "Find terminal themes and voice input in Settings"
-        ]
-      }
-    ],
-    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.9.1-521/Actor.dmg"
   }
 ]
