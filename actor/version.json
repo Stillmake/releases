@@ -1,5 +1,30 @@
 [
   {
+    "version": "2.12.0",
+    "build": 597,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Search Git history by commit message, file or author (⌘F)"
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "The View menu now lists split panes in sidebar order (⌘1–⌘9)"
+        ]
+      },
+      {
+        "title": "Compatibility",
+        "items": [
+          "Actor 2.12 requires a Mac with Apple silicon"
+        ]
+      }
+    ],
+    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.12.0-597/Actor.dmg"
+  },
+  {
     "version": "2.11.1",
     "build": 590,
     "notes": [
@@ -99,30 +124,5 @@
       }
     ],
     "url": "https://github.com/Stillmake/releases/releases/download/actor-2.9.3-547/Actor.dmg"
-  },
-  {
-    "version": "2.9.2",
-    "build": 533,
-    "notes": [
-      {
-        "title": "New Features",
-        "items": [
-          "Reorder panes by dragging them",
-          "Drag files onto editors to open them to the side",
-          "Filter Git history by the current and remote branches",
-          "See outgoing commit counts and push in triangular workflows",
-          "Set a tab group workspace from a session",
-          "See session attention and progress in the status indicator",
-          "See empty and missing folders in the file tree"
-        ]
-      },
-      {
-        "title": "Bug Fixes",
-        "items": [
-          "Failed Git actions show an error in context"
-        ]
-      }
-    ],
-    "url": "https://github.com/Stillmake/releases/releases/download/actor-2.9.2-533/Actor.dmg"
   }
 ]

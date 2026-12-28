@@ -1,5 +1,29 @@
 [
   {
+    "version": "2.12.0",
+    "build": 597,
+    "notes": [
+      {
+        "title": "New Features",
+        "items": [
+          "Search Git history by commit message, file or author (⌘F)"
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "The View menu now lists split panes in sidebar order (⌘1–⌘9)"
+        ]
+      },
+      {
+        "title": "Compatibility",
+        "items": [
+          "Actor 2.12 requires a Mac with Apple silicon"
+        ]
+      }
+    ]
+  },
+  {
     "version": "2.11.1",
     "build": 590,
     "notes": [
